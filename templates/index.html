@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🔥 GitHub Roast Bot</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <div class="header">
+        <h1>🔥 GitHub Roast Bot</h1>
+        <p>GitHub profile দাও, আমি roast করবো 😈</p>
+    </div>
+
+    <!-- Input Section -->
+    <div class="container">
+        <div class="input-box">
+            <input 
+                type="text" 
+                id="username" 
+                placeholder="GitHub username লেখো... (e.g. torvalds)"
+                autocomplete="off"
+            />
+            <button id="roastBtn" onclick="getRoast()">
+                🔥 Roast করো!
+            </button>
+        </div>
+
+        <!-- Loading -->
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <p>AI roast বানাচ্ছে... 🤖</p>
+        </div>
+
+        <!-- Error -->
+        <div class="error-box" id="errorBox"></div>
+
+        <!-- Result Section -->
+        <div class="result" id="result">
+
+            <!-- Profile Card -->
+            <div class="profile-card" id="profileCard">
+                <h2 id="profileName"></h2>
+                <p id="profileBio"></p>
+                <div class="stats">
+                    <div class="stat">
+                        <span id="statStars">0</span>
+                        <label>⭐ Stars</label>
+                    </div>
+                    <div class="stat">
+                        <span id="statFollowers">0</span>
+                        <label>👥 Followers</label>
+                    </div>
+                    <div class="stat">
+                        <span id="statRepos">0</span>
+                        <label>📁 Repos</label>
+                    </div>
+                    <div class="stat">
+                        <span id="statLang">-</span>
+                        <label>💻 Top Lang</label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Roast Card -->
+            <div class="roast-card" id="roastCard">
+                <h3>🔥 তোমার Roast</h3>
+                <div class="roast-text" id="roastText"></div>
+                <button class="share-btn" onclick="copyRoast()">
+                    📋 Copy Roast
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="/static/js/main.js"></script>
+</body>
+</html>
